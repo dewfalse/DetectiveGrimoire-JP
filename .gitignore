@@ -1,0 +1,21 @@
+# Python
+.venv/
+.buildenv/
+__pycache__/
+*.pyc
+
+# 作業用の出力（日本語化済みのゲームファイルを含むため公開しない）
+build/
+build_selftest/
+release/
+*.zip
+install_log.txt
+
+# ゲームの英語の原文を含むローカル専用のファイル
+translation/local/
+
+# ゲームのファイル
+*.swf
+*.swf.orig
+*.mp4
+*.mp3

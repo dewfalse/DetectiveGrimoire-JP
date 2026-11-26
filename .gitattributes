@@ -1,0 +1,5 @@
+# Windows のバッチと PowerShell は CRLF のまま（GitHub の「Download ZIP」でも）
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+# 翻訳表は改行コードを変換しない（セル内の改行 LF と行末の CRLF を区別しているため）
+*.csv -text

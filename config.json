@@ -1,0 +1,67 @@
+{
+  "game_dir": "",
+  "font_path": [
+    [
+      "%WINDIR%/Fonts/BIZ-UDGothicB.ttc",
+      1
+    ],
+    [
+      "%LOCALAPPDATA%/Microsoft/Windows/Fonts/BIZUDPGothic-Bold.ttf",
+      0
+    ],
+    [
+      "%WINDIR%/Fonts/BIZUDPGothic-Bold.ttf",
+      0
+    ],
+    [
+      "fonts/BIZUDPGothic-Bold.ttf",
+      0
+    ]
+  ],
+  "font_index": 0,
+  "default_scale": 0.9,
+  "csv": "translation/texts.csv",
+  "build_dir": "build",
+  "backup_dir": "backup",
+  "overflow_warn_ratio": 1.08,
+  "bubble_chars": 13,
+  "name_chars": 5,
+  "text_boxes": [
+    {
+      "prefix": "centralboxes/",
+      "chars": 13,
+      "max_lines": 3
+    }
+  ],
+  "main_swf": "DetectiveGrimoireDesktopSteam.swf",
+  "code_csv": "translation/code_strings.csv",
+  "dynamic_fonts": [
+    [
+      "menus/DialogueBoxGraphic.swf",
+      165
+    ],
+    [
+      "minds/MindsGraphic.swf",
+      16
+    ]
+  ],
+  "edittext_overrides": {
+    "minds/MindsGraphic.swf#17": {
+      "font_px": 24
+    }
+  },
+  "image_csv": "translation/image_texts.csv",
+  "bitmap_csv": "translation/bitmap_texts.csv",
+  "shape_font_path": [
+    [
+      "%WINDIR%/Fonts/yumindb.ttf",
+      0
+    ],
+    [
+      "%WINDIR%/Fonts/BIZ-UDMinchoM.ttc",
+      1
+    ]
+  ],
+  "shape_font_index": 0,
+  "shape_weight": 0.05
+}

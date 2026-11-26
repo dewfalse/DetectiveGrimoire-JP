@@ -1,0 +1,149 @@
+﻿key,kind,translation,status,note
+menus/TitleScreenGraphic.swf#346,onoff,オン|オフ,下訳,スイッチ。左が明るい文字、右が暗い文字
+menus/OptionsGraphic.swf#36,onoff,オン|オフ,下訳,スイッチ。左が明るい文字、右が暗い文字
+menus/OptionsGraphic.swf#42,onoff,オン|オフ,下訳,スイッチ。左が明るい文字、右が暗い文字
+menus/OptionsGraphic.swf#47,onoff,オン|オフ,下訳,スイッチ。左が明るい文字、右が暗い文字
+menus/OptionsGraphic.swf#33,label,"キラキラ
+ヒント表示",下訳,透明背景の文字
+menus/ClueSelectGraphic.swf#183,tab,手がかり,下訳,手がかりファイルの分類の見出し。暗い板の上の明るい文字
+menus/ClueSelectGraphic.swf#186,tab,フィルム,下訳,手がかりファイルの分類の見出し。暗い板の上の明るい文字
+menus/ClueSelectGraphic.swf#189,tab,日誌,下訳,手がかりファイルの分類の見出し。暗い板の上の明るい文字
+menus/ClueSelectGraphic.swf#192,tab,"犯行
+現場",下訳,手がかりファイルの分類の見出し。暗い板の上の明るい文字
+menus/ProfileGraphic.swf#122,tab,ページ 1,下訳,人物ファイルのページの見出し。左右のねじは残す
+menus/ProfileGraphic.swf#125,tab,ページ 1,下訳,人物ファイルのページの見出し。左右のねじは残す
+menus/ProfileGraphic.swf#129,tab,ページ 2,下訳,人物ファイルのページの見出し。左右のねじは残す
+menus/ProfileGraphic.swf#132,tab,ページ 2,下訳,人物ファイルのページの見出し。左右のねじは残す
+areas/AreaBGraphic.swf#71,outlined,入り口,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+areas/AreaCGraphic.swf#365,outlined,十字路,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+areas/AreaDGraphic.swf#197,outlined,抗議の場,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+areas/AreaEGraphic.swf#185,outlined,空き地,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+areas/AreaFGraphic.swf#74,outlined,小道,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+areas/AreaGGraphic.swf#524,outlined,森,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+areas/AreaHGraphic.swf#65,outlined,つり橋,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+areas/AreaIGraphic.swf#153,outlined,カフェ,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+areas/AreaJGraphic.swf#148,outlined,ギフトショップ,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+areas/AreaKGraphic.swf#75,outlined,ツリーハウス,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+areas/AreaLGraphic.swf#109,outlined,事務所の外,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+areas/AreaMGraphic.swf#29,outlined,事務所,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+areas/AreaNGraphic.swf#155,outlined,博物館,下訳,画面下のエリア名。縁取り付きの文字、左右の点は残す
+talk/burle.swf#568,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/burle.swf#571,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/burle.swf#574,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/burle.swf#649,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/burle.swf#652,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/burle.swf#655,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/echo.swf#695,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/echo.swf#698,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/echo.swf#701,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/echo.swf#728,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/echo.swf#731,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/echo.swf#734,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/folder.swf#710,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/folder.swf#713,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/folder.swf#716,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/folder.swf#776,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/folder.swf#779,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/folder.swf#782,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/harper.swf#551,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/harper.swf#554,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/harper.swf#557,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/harper.swf#592,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/harper.swf#595,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/harper.swf#598,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/sally.swf#721,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/sally.swf#724,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/sally.swf#727,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/sally.swf#798,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/sally.swf#801,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/sally.swf#804,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/vanDePeer.swf#618,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/vanDePeer.swf#621,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/vanDePeer.swf#624,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/vanDePeer.swf#665,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/vanDePeer.swf#668,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/vanDePeer.swf#671,plate,チャレンジ達成,下訳,チャレンジ達成の看板（左右の切れた鎖と光は残す）
+talk/weybridge.swf#716,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/weybridge.swf#719,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+talk/weybridge.swf#722,plate,チャレンジ開始,下訳,チャレンジ開始の看板（左右の鎖は残す）
+menus/AreaNotesGraphic.swf#118,sign:184,沼の\n船着き場,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#128,sign:184,入り口,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#151,sign:184,十字路,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#165,sign:184,ギフト\nショップ,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#184,sign:184,カフェ,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#203,sign:184,つり橋,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#212,sign:184,ツリー\nハウス,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#231,sign:184,森,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#245,sign:184,小道,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#259,sign:184,博物館,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#288,sign:184,空き地,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#297,sign:184,事務所の外,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#316,sign:184,事務所,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesGraphic.swf#345,sign:184,抗議の場,下訳,メモ画面のエリア見出し（板は #184 から作り直す）
+menus/AreaNotesSelectGraphic.swf#167,glow,事務所,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#170,glow,事務所,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#174,glow,事務所の外,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#177,glow,事務所の外,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#181,glow,抗議の場,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#184,glow,抗議の場,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#188,glow,十字路,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#191,glow,十字路,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#195,glow,入り口,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#198,glow,入り口,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#202,glow,沼の\n船着き場,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#205,glow,沼の\n船着き場,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#209,glow,ギフト\nショップ,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#212,glow,ギフト\nショップ,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#216,glow,カフェ,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#219,glow,カフェ,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#223,glow,つり橋,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#226,glow,つり橋,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#230,glow,ツリー\nハウス,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#233,glow,ツリー\nハウス,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#237,glow,森,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#240,glow,森,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#244,glow,小道,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#247,glow,小道,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#251,glow,博物館,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#254,glow,博物館,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#258,glow,空き地,下訳,メモのエリア選択（黄色の状態）
+menus/AreaNotesSelectGraphic.swf#261,glow,空き地,下訳,メモのエリア選択（白の状態）
+menus/AreaNotesSelectGraphic.swf#266,label,メモ,下訳,メモのエリア選択画面の見出し
+menus/ProfileGraphic.swf#115,arch,人物ファイル,下訳,人物ファイルのタブ（弧に沿った文字）
+menus/ProfileGraphic.swf#118,arch,人物ファイル,下訳,人物ファイルのタブ（もう一方の状態）
+menus/ProfileGraphic.swf#216,glow,サリー・スピアーズ,下訳,人物ファイル上部の名前
+menus/ProfileGraphic.swf#271,glow,エコー,下訳,人物ファイル上部の名前
+menus/ProfileGraphic.swf#309,glow,ハーパー,下訳,人物ファイル上部の名前
+menus/ProfileGraphic.swf#343,glow,ヴァン・デ・ピア,下訳,人物ファイル上部の名前
+menus/ProfileGraphic.swf#380,glow,ボビー・バール,下訳,人物ファイル上部の名前
+menus/ProfileGraphic.swf#411,glow,フォルダー捜査官,下訳,人物ファイル上部の名前
+menus/ProfileGraphic.swf#444,glow,ウェイブリッジ夫人,下訳,人物ファイル上部の名前
+menus/ProfileGraphic.swf#476,glow,ボギー,下訳,人物ファイル上部の名前
+menus/ProfileGraphic.swf#505,glow,レミントン氏,下訳,人物ファイル上部の名前
+menus/ProfileSelectGraphic.swf#210,glow,サリー・スピアーズ,下訳,人物選択で選んだときの名前
+menus/ProfileSelectGraphic.swf#247,glow,エコー,下訳,人物選択で選んだときの名前
+menus/ProfileSelectGraphic.swf#274,glow,ハーパー,下訳,人物選択で選んだときの名前
+menus/ProfileSelectGraphic.swf#302,glow,ヴァン・デ・ピア,下訳,人物選択で選んだときの名前
+menus/ProfileSelectGraphic.swf#341,glow,ボビー・バール,下訳,人物選択で選んだときの名前
+menus/ProfileSelectGraphic.swf#399,glow,ウェイブリッジ夫人,下訳,人物選択で選んだときの名前
+menus/ProfileSelectGraphic.swf#461,glow,フォルダー捜査官,下訳,人物選択で選んだときの名前
+menus/ProfileSelectGraphic.swf#485,glow,ボギー,下訳,人物選択で選んだときの名前
+menus/ProfileSelectGraphic.swf#508,glow,レミントン氏,下訳,人物選択で選んだときの名前
+menus/ProfileSelectGraphic.swf#499,tab:1.35,被害者,下訳,人物選択（被害者の札）
+"minigames/HandsMinigameGraphic.swf#157@290,215,648,505","paint:left,i","歴史的なスケッチに
+よると、その皮膚には
+斑点や模様が
+いくつもあったらしい。
+ヒキガエルやカエルの
+皮膚に似ている。",下訳,爪の展示パネル 左上の説明（斜体）
+"minigames/HandsMinigameGraphic.swf#157@1620,195,1995,400",paint:right,"鋭く目立つ3本の爪。
+沼の怪物ボギーの
+主な武器だったと
+言われている。",下訳,爪の展示パネル 右上の説明
+"minigames/HandsMinigameGraphic.swf#157@1625,425,1995,560",paint:right,"初期のスケッチには
+小さな親指まで
+描かれたものもある。",下訳,爪の展示パネル 右の説明（2段落目）
+"minigames/HandsMinigameGraphic.swf#157@425,595,730,660","paint:center,i,s=1.3",例 A,下訳,爪の展示パネル 左の見本の見出し（斜体）
+"minigames/HandsMinigameGraphic.swf#157@1565,598,1875,665","paint:center,s=1.3",例 B,下訳,爪の展示パネル 右の見本の見出し
+"minigames/HandsMinigameGraphic.swf#157@285,1278,2015,1362","paint:center,s=0.95",スケッチを元に再現した怪物の爪の例,下訳,爪の展示パネル 下の大きな説明
+"minigames/HandsMinigameGraphic.swf#157@990,1356,1310,1412",paint:center,触らないでください,下訳,爪の展示パネル 赤い注意書き（ボタンの裏に隠れがち）
