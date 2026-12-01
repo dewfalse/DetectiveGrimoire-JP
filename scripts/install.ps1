@@ -20,6 +20,11 @@ Write-Host "Detective Grimoire 日本語化MOD $version インストール"
 Write-Host ''
 try {
     Set-Content -LiteralPath $log -Value ("install " + $version + " " + (Get-Date -Format s)) -Encoding UTF8
+    $work = Get-WorkTemp  # 先に決めておく（Python などの子プロセスも同じ一時フォルダを使う）
+    if ($script:OwnTemp) {
+        Write-Host 'Windows の一時フォルダ（TEMP）が見つからないため、このMODのフォルダの中の temp フォルダを使います。'
+        Add-Content -LiteralPath $log -Value ('一時フォルダが使えないため ' + $work + ' を使用（' + $script:OrigTempEnv + '）') -Encoding UTF8
+    }
     $game = Find-GameDir $GameDir
     Write-Host "ゲームフォルダ: $game"
     Assert-GameNotRunning
@@ -45,7 +50,7 @@ try {
 
     # 2. 日本語化したファイルを作る（ゲームの元のファイル + 翻訳データ + Windows の日本語フォント）
     if (-not $BuildDir) {
-        $tmp = Join-Path ([IO.Path]::GetTempPath()) ('DetectiveGrimoire-JP-' + [guid]::NewGuid().ToString('N').Substring(0, 8))
+        $tmp = Join-PathSafe $work ('DetectiveGrimoire-JP-' + [guid]::NewGuid().ToString('N').Substring(0, 8))
         $exe = Join-Path $ModRoot 'bin\dgjp-build.exe'
         if (Test-Path -LiteralPath $exe) {
             # 配布版: Python を同梱した作成プログラム
@@ -98,7 +103,10 @@ try {
     Write-Host ''
     Write-Host ('エラー: ' + $_.Exception.Message) -ForegroundColor Red
     Add-Content -LiteralPath $log -Value ('ERROR: ' + $_.Exception.Message) -Encoding UTF8 -ErrorAction SilentlyContinue
+    Write-Diagnostics $log $_
+    Write-Host '原因を調べるための情報を install_log.txt に書きました。不具合の報告にはこのファイルを添えてください。'
     exit 1
 } finally {
     if ($tmp -and (Test-Path -LiteralPath $tmp)) { Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue }
+    Remove-WorkTemp
 }

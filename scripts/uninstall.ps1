@@ -32,5 +32,9 @@ try {
 } catch {
     Write-Host ''
     Write-Host ('エラー: ' + $_.Exception.Message) -ForegroundColor Red
+    $log = Join-Path $ModRoot 'uninstall_log.txt'
+    Set-Content -LiteralPath $log -Value ('uninstall ' + (Get-Date -Format s) + ' ERROR: ' + $_.Exception.Message) -Encoding UTF8 -ErrorAction SilentlyContinue
+    Write-Diagnostics $log $_
+    Write-Host '原因を調べるための情報を uninstall_log.txt に書きました。不具合の報告にはこのファイルを添えてください。'
     exit 1
 }

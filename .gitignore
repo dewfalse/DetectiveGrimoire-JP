@@ -10,6 +10,8 @@ build_selftest/
 release/
 *.zip
 install_log.txt
+uninstall_log.txt
+temp/
 
 # ゲームの英語の原文を含むローカル専用のファイル
 translation/local/

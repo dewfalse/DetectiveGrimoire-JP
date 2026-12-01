@@ -137,8 +137,11 @@ def plan_files(kind, version, exe_files=None):
     release (the Python sources and requirements are then left out: players run bin/dgjp-build.exe)."""
     out = []
 
-    def add_text(dst, text, bom=False, crlf=False):
-        text = text.replace('\r\n', '\n').replace('1.0.0', version)
+    def add_text(dst, text, bom=False, crlf=False, versioned=False):
+        text = text.replace('\r\n', '\n')
+        if versioned:  # the guide's title line: 'v{VERSION}' in the template, 'v1.2.3' when made from the repository
+            first, _, rest = text.partition('\n')
+            text = re.sub(r'v(\{VERSION\}|\d+(\.\d+)+)', 'v' + version, first, count=1) + '\n' + rest
         if crlf:
             text = text.replace('\n', '\r\n')
         out.append((dst, (('﻿' if bom else '') + text).encode('utf-8')))
@@ -161,14 +164,14 @@ def plan_files(kind, version, exe_files=None):
     if kind == 'repo':
         for rel in ('README.md', 'INSTALL.txt', 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'CHANGELOG.md', '.gitignore',
                     '.gitattributes'):
-            add_text(rel, text_of(template(rel)))
+            add_text(rel, text_of(template(rel)), versioned=(rel == 'INSTALL.txt'))
         for p in sorted(glob.glob(template('docs/*'))):
             add_text('docs/' + os.path.basename(p), text_of(p))
         add_text('translation/glossary.md', text_of(os.path.join(ROOT, 'translation', 'glossary.md')))
         for p in sorted(glob.glob(os.path.join(ROOT, 'translation', 'draft', '*.txt'))):
             add_text('translation/draft/' + os.path.basename(p), text_of(p))
     else:
-        add_text('README.txt', text_of(template('INSTALL.txt')), bom=True, crlf=True)
+        add_text('README.txt', text_of(template('INSTALL.txt')), bom=True, crlf=True, versioned=True)
         add_text('LICENSE.txt', text_of(template('LICENSE')), crlf=True)
         add_text('THIRD_PARTY_NOTICES.txt', text_of(template('THIRD_PARTY_NOTICES.md')), bom=True, crlf=True)
         add_text('CHANGELOG.txt', text_of(template('CHANGELOG.md')), bom=True, crlf=True)
